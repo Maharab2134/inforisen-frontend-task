@@ -4,6 +4,25 @@ This project is a React implementation of the **Inforisen** dark-mode SMM Panel 
 
 ---
 
+## Screenshots
+
+> Add your screenshots inside the `screenshots/` folder using the filenames below (or update the paths).
+
+### Hero & Navbar
+![Hero Section](./screenshots/hero.png)
+
+### Interactive Platform Services & Payment Orbit
+| Platform Showcase | Payment Gateways |
+| :---: | :---: |
+| ![Platform Tabs](./screenshots/platforms.png) | ![Payment Gateways](./screenshots/payment-gateways.png) |
+
+### Day Mode & Mobile Responsive View
+| Day Mode | Mobile View |
+| :---: | :---: |
+| ![Day Mode](./screenshots/day-mode.png) | ![Mobile View](./screenshots/mobile-view.png) |
+
+---
+
 ## What Was Built
 
 I recreated the full landing page structure from top to bottom as a responsive React application:
