@@ -12,9 +12,9 @@ This project is a React implementation of the **Inforisen** dark-mode SMM Panel 
 ![Hero Section](./screenshots/hero.png)
 
 ### Interactive Platform Services & Payment Orbit
-| Platform Showcase | Payment Gateways |
-| :---: | :---: |
-| ![Platform Tabs](./screenshots/platforms.png) | ![Payment Gateways](./screenshots/payment-gateways.png) |
+| Platform Showcase 
+| :---: | 
+| ![Platform Tabs](./screenshots/platforms.png) |
 
 ### Mobile Responsive View
 | Mobile View |
