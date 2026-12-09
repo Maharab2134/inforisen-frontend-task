@@ -16,10 +16,10 @@ This project is a React implementation of the **Inforisen** dark-mode SMM Panel 
 | :---: | :---: |
 | ![Platform Tabs](./screenshots/platforms.png) | ![Payment Gateways](./screenshots/payment-gateways.png) |
 
-### Day Mode & Mobile Responsive View
-| Day Mode | Mobile View |
-| :---: | :---: |
-| ![Day Mode](./screenshots/day-mode.png) | ![Mobile View](./screenshots/mobile-view.png) |
+### Mobile Responsive View
+| Mobile View |
+| :---: |
+| ![Mobile View](./screenshots/mobile-view.png) |
 
 ---
 
